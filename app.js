@@ -16,7 +16,7 @@ let todos = [
 
     })
     const PORT = process.env.PORT;
-
+app.get("/", (req, res) => res.send ("Welcome to the todo API!"));
 
     app.listen(PORT, ()=>{
 console.log(`API is live on ${PORT}`);
